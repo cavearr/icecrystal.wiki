@@ -2,5 +2,11 @@ El manejo de la LCD se plantea como si fuera una pantalla mucho más avanzada (t
 
 La memoria de vídeo va a estar mapeada en memoria RAM, podría ser una memoria externa y compartida con el resto del sistema o  ser una memoria interna dedicada para la LCD.
 
-De cara a que la LCD pueda estar incorporada en entornos más completos, vamos a establecer la memoria RAM con un bus de direcciones de 16bits y así poder tener la posibilidad de direccionar en un momento dado 64Kb
+Inicialmente vamos a contemplar que es una memoria sólo para la LCD y así simplificaremos los ejemplos.
+
+El tamaño máximo que necesitaremos (para calcular el ancho de palabra de las direciones será) en el caso más drástico será una LCD de 4 líneas que  lleva dos chips en cascada.
+
+Así que necesitaremos 80 caracteres por chip, es decir 160 caracteres de 8bits cada uno.
+
+Como vamos a almacenar en la memoria los dos bits de control para flexibilizar el uso y así poder incluso meter comandos entre medias, utilizaremos los 8 de datos +2 para control es decir 10bits.
 
