@@ -8,5 +8,21 @@ El tamaño máximo que necesitaremos (para calcular el ancho de palabra de las d
 
 Así que necesitaremos 80 caracteres por chip, es decir 160 caracteres de 8bits cada uno.
 
+Como podemos personalizar 8 caracteres y el formato de comando es:
+- DIRECCION
+- LINEA de bits
+
+y cada caracter tiene 8 líneas de bits, necesitaremos para personalizar cada caracter 8 posiciones de memoria para los datos y 8 para la dirección, así que en total 16 palabras por caracter.
+
+Si personalizáramos los 8 caracteres posibles serían 16*8 = 128 palabras.
+
+Es decir  en total necesitamos para mapear la LCD y almacenar los caracteres personalizados 128+160 = 288 palabras.
+
+A esto hay que añadirle un rango para posibles inicializaciones, actualmente por ejemplo usamos 6 palabras de inicialización.
+
+Así que en el caso actual necesitaríamos 288+6= 294 palabras
+
+por redondear bits vamos a usar un rango de direciones de 9 bits y así podremos utilizar hasta 512 Palabras.
+
 Como vamos a almacenar en la memoria los dos bits de control para flexibilizar el uso y así poder incluso meter comandos entre medias, utilizaremos los 8 de datos +2 para control es decir 10bits.
 
