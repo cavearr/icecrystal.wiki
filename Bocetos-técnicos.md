@@ -1,0 +1,1 @@
+Esta sección contendrá anotaciones, planteamientos o cualquier bosquejo que surja durante el desarrollo.
