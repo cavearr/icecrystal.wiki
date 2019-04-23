@@ -26,3 +26,12 @@ por redondear bits vamos a usar un rango de direciones de 9 bits y así podremos
 
 Como vamos a almacenar en la memoria los dos bits de control para flexibilizar el uso y así poder incluso meter comandos entre medias, utilizaremos los 8 de datos +2 para control es decir 10bits.
 
+## Generación señal E
+
+La señal E es como el reloj de la LCD , es la señal que le indica cuando debe ejecutar un comando.
+
+El tiempo de funcionamiento del ciclo son 500ns por lo que deberemos estar 250 a 1 y 250ns a 0.
+
+Para el ciclo E se ha generado el siguiente circuito que se activará y desactivará con la máquina de arranque y parada:
+
+
